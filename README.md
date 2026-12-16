@@ -12,10 +12,10 @@ I build tools for medical imaging and study how machine learning models perform 
 
 ### Systems & Applications
 
-- [BIDS Lite Organizer](https://github.com/Jessy-Ding/BIDS-Lite-Organizer) — A Python tool that organizes neuroimaging files into a BIDS directory structure using participant metadata. Researchers can preview the proposed file layout before making changes.
-- [HN_NLP](https://github.com/Jessy-Ding/HN_NLP) — A team study using topic modeling and stance classification to analyze 1,014 Hacker News comments about AI coding tools.
-- [ModelShelf](https://github.com/Jessy-Ding/modelshelf) — A Java desktop app for comparing AI models, datasets, and tools. It shows how each recommendation earned its score.
-- [MoodShift Recommender](https://github.com/Jessy-Ding/applied-ai-system-project) — A music recommender that ranks songs by mood, genre, and audio features and accepts natural language requests.
+- [BIDS Lite Organizer](https://github.com/Jessy-Ding/BIDS-Lite-Organizer) — Automated BIDS file organization with a preview of proposed changes.
+- [HN_NLP](https://github.com/Jessy-Ding/HN_NLP) — Topic modeling and stance analysis of 1,014 comments on AI coding tools.
+- [ModelShelf](https://github.com/Jessy-Ding/modelshelf) — Side-by-side AI model comparisons and explainable recommendations.
+- [MoodShift Recommender](https://github.com/Jessy-Ding/applied-ai-system-project) — Song recommendations based on mood, genre, and audio features.
 
 ## Contributor
 
