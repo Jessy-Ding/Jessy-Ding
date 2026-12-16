@@ -2,7 +2,7 @@
 
 I'm an MS in Computer Science student at Northeastern University with a background in medicine and research at Brigham and Women's Hospital and Harvard Medical School.
 
-My interests span software engineering, AI systems, and applied machine learning. I enjoy building practical tools, exploring new algorithms, and evaluating how AI performs on real-world problems.
+My interests lie in AI methods and systems, with a focus on developing new algorithms and building intelligent software.
 
 ## Publications
 
