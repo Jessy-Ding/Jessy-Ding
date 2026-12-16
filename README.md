@@ -8,4 +8,9 @@ I build tools for medical imaging and study how machine learning models perform 
 - [TorchIO contribution](https://github.com/Jessy-Ding/su26-ai301-contribution) tests whether intensity inversion improves segmentation across MRI sequences.
 - [Developer stances toward generative AI](https://github.com/Jessy-Ding/HN_NLP) analyzes Hacker News discussions about AI coding tools.
 
+## Contributor
+
+- [CS5800 Constraint Satisfaction Project](https://github.com/yikangliu823/cs5800-csp)
+- [AlgoArena](https://github.com/yikangliu823/algo_arena)
+
 [LinkedIn](https://www.linkedin.com/in/mengyuan-ding) · [Email](mailto:ding.mengyu@northeastern.edu)
