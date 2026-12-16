@@ -10,7 +10,7 @@ I build tools for medical imaging and study how machine learning models perform 
 
 ## Contributor
 
-- [CS5800 Constraint Satisfaction Project](https://github.com/yikangliu823/cs5800-csp) — I tested whether LLMs could solve constraint satisfaction problems directly or speed up a solver by choosing which values to try first.
-- [AlgoArena](https://github.com/yikangliu823/algo_arena) — I helped design a classroom study and developed surveys and interview guides to examine how students use AI-generated quiz feedback.
+- [CS5800 Constraint Satisfaction Project](https://github.com/yikangliu823/cs5800-csp) — LLM experiments on constraint solving and value ordering.
+- [AlgoArena](https://github.com/yikangliu823/algo_arena) — Software design, iterative development, and end-to-end testing.
 
 [LinkedIn](https://www.linkedin.com/in/mengyuan-ding) · [Email](mailto:ding.mengyu@northeastern.edu)
