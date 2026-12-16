@@ -1,8 +1,8 @@
 # Mengyuan (Jessy) Ding
 
-I'm pursuing an MS in Computer Science at Northeastern University. I previously worked in research at Brigham and Women's Hospital and Harvard Medical School.
+I'm an MS in Computer Science student at Northeastern University with a background in medicine and research at Brigham and Women's Hospital and Harvard Medical School.
 
-I build tools for medical imaging and study how machine learning models perform across scanners, sites, and datasets.
+My interests span software engineering, AI systems, and applied machine learning. I enjoy building practical tools, exploring new algorithms, and evaluating how AI performs on real-world problems.
 
 ## Projects
 
