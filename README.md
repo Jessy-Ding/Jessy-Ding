@@ -23,4 +23,8 @@ My interests span software engineering, AI systems, and applied machine learning
 - [CS5800 Constraint Satisfaction Project](https://github.com/yikangliu823/cs5800-csp) — LLM experiments on constraint solving and value ordering.
 - [AlgoArena](https://github.com/yikangliu823/algo_arena) — Software design, iterative development, and end-to-end testing.
 
+### Planned contribution
+
+- [Open Political Sensitivity Leaderboard](https://huggingface.co/spaces/DarkUnitLab/open-political-sensitivity-leaderboard) — Evaluates how local LLMs answer and annotate politically sensitive prompts.
+
 [LinkedIn](https://www.linkedin.com/in/mengyuan-ding) · [Email](mailto:ding.mengyu@northeastern.edu)
