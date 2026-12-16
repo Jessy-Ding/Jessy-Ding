@@ -15,7 +15,7 @@ My interests span software engineering, AI systems, and applied machine learning
 - [BIDS Lite Organizer](https://github.com/Jessy-Ding/BIDS-Lite-Organizer) — Automated BIDS file organization with a preview of proposed changes.
 - [HN_NLP](https://github.com/Jessy-Ding/HN_NLP) — Topic modeling and stance analysis of 1,014 comments on AI coding tools.
 - [ModelShelf](https://github.com/Jessy-Ding/modelshelf) — Side-by-side AI model comparisons and explainable recommendations.
-- [MoodShift Recommender](https://github.com/Jessy-Ding/applied-ai-system-project) — Song recommendations based on mood, genre, and audio features.
+- [MoodShift Recommender](https://github.com/Jessy-Ding/MoodShift-Recommender) — Song recommendations based on mood, genre, and audio features.
 
 ## Contributor
 
