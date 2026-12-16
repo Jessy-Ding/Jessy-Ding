@@ -4,9 +4,13 @@ I'm an MS in Computer Science student at Northeastern University with a backgrou
 
 My interests span software engineering, AI systems, and applied machine learning. I enjoy building practical tools, exploring new algorithms, and evaluating how AI performs on real-world problems.
 
+## Publications
+
+*Coming soon.*
+
 ## Projects
 
-### Research
+### Research Projects
 
 - [Developer Views on AI Coding Tools](https://github.com/Jessy-Ding/AI-Coding-Tool-Stances) — An NLP study of 1,014 Hacker News comments using topic modeling, LLM-based stance classification, and human validation.
 
