@@ -19,7 +19,7 @@ My interests span software engineering, AI systems, and applied machine learning
 ## Contributor
 
 - [TorchIO](https://github.com/Jessy-Ding/su26-ai301-contribution) — Intensity inversion experiments for MRI segmentation across sequences.
-- [CS5800 Constraint Satisfaction Project](https://github.com/yikangliu823/cs5800-csp) — LLM experiments on constraint solving and value ordering.
+- [LLMs as Constraint Solvers and Search Heuristics](https://github.com/yikangliu823/cs5800-csp) — Built a benchmark to verify LLM solutions and measure how LLM-guided value ordering affects backtracking and runtime.
 - [AlgoArena](https://github.com/yikangliu823/algo_arena) — Software design, iterative development, and end-to-end testing.
 - [Open Political Sensitivity Leaderboard](https://huggingface.co/spaces/DarkUnitLab/open-political-sensitivity-leaderboard) (Planned) — Evaluates how local LLMs answer and annotate politically sensitive prompts.
 
