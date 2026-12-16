@@ -8,12 +8,11 @@ My interests span software engineering, AI systems, and applied machine learning
 
 ### Research
 
-*Coming soon.*
+- [Developer Views on AI Coding Tools](https://github.com/Jessy-Ding/HN_NLP) — An NLP study of 1,014 Hacker News comments using topic modeling, LLM-based stance classification, and human validation.
 
 ### Systems & Applications
 
 - [BIDS Lite Organizer](https://github.com/Jessy-Ding/BIDS-Lite-Organizer) — Automated BIDS file organization with a preview of proposed changes.
-- [Developer Views on AI Coding Tools](https://github.com/Jessy-Ding/HN_NLP) — Topic modeling and stance analysis of 1,014 Hacker News comments.
 - [ModelShelf](https://github.com/Jessy-Ding/modelshelf) — Side-by-side AI model comparisons and explainable recommendations.
 - [MoodShift Recommender](https://github.com/Jessy-Ding/MoodShift-Recommender) — Song recommendations based on mood, genre, and audio features.
 
