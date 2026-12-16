@@ -8,7 +8,7 @@ My interests span software engineering, AI systems, and applied machine learning
 
 ### Research
 
-- [Developer Views on AI Coding Tools](https://github.com/Jessy-Ding/HN_NLP) — An NLP study of 1,014 Hacker News comments using topic modeling, LLM-based stance classification, and human validation.
+- [Developer Views on AI Coding Tools](https://github.com/Jessy-Ding/AI-Coding-Tool-Stances) — An NLP study of 1,014 Hacker News comments using topic modeling, LLM-based stance classification, and human validation.
 
 ### Systems & Applications
 
